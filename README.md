@@ -22,11 +22,11 @@ what I learn along the way goes on [lscythe.dev](https://lscythe.dev).
 
 <table>
   <tr>
-    <td width="108"><a href="https://github.com/lscythe/jalvio-service"><img src="assets/sigils/jalvio.svg" width="96" alt="Sigil for jalvio"></a></td>
+    <td width="108"><a href="https://github.com/lscythe/Timbre"><img src="assets/sigils/timbre.svg" width="96" alt="Sigil for Timbre"></a></td>
     <td>
-      <a href="https://github.com/lscythe/jalvio-service"><b>Jalvio // mobility</b></a> &nbsp;<code>Go · GTFS</code><br>
-      An Indonesia-first mobility app. First up is its self-hosted Go backend for public transit
-      data: GTFS stop and route search, live bus positions over MQTT, and stop facilities.
+      <a href="https://github.com/lscythe/jalvio-service"><b>Timbre // Music</b></a> &nbsp;<code>Kotlin · Multiplatform</code><br>
+      Cross-platform music player for Android, desktop and iOS, built with Kotlin Multiplatform and Compose Multiplatform. 
+      Plays your local library with detailed stream info, and has a fully FOSS Android flavor.
     </td>
   </tr>
 </table>
