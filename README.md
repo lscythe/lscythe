@@ -24,9 +24,10 @@ what I learn along the way goes on [lscythe.dev](https://lscythe.dev).
   <tr>
     <td width="108"><a href="https://github.com/lscythe/Timbre"><img src="assets/sigils/timbre.svg" width="96" alt="Sigil for Timbre"></a></td>
     <td>
-      <a href="https://github.com/lscythe/jalvio-service"><b>Timbre // Music</b></a> &nbsp;<code>Kotlin · Multiplatform</code><br>
-      Cross-platform music player for Android, desktop and iOS, built with Kotlin Multiplatform and Compose Multiplatform. 
-      Plays your local library with detailed stream info, and has a fully FOSS Android flavor.
+      <a href="https://github.com/lscythe/Timbre"><b>Timbre // Music</b></a> &nbsp;<code>Kotlin · Multiplatform</code><br>
+      Cross-platform music player for Android, desktop and iOS, built with Kotlin Multiplatform and
+      Compose Multiplatform. Plays your local library with detailed stream info, and has a fully FOSS
+      Android flavor.
     </td>
   </tr>
 </table>
@@ -34,14 +35,6 @@ what I learn along the way goes on [lscythe.dev](https://lscythe.dev).
 ### `BLD.01` · Open builds
 
 <table>
-  <tr>
-    <td width="108"><a href="https://github.com/lscythe/xuefu"><img src="assets/sigils/xuefu.svg" width="96" alt="Sigil for xuefu"></a></td>
-    <td>
-      <a href="https://github.com/lscythe/xuefu"><b>血符 XueFu</b></a> &nbsp;<code>TypeScript · Bun</code><br>
-      A terminal-native developer cockpit: Jira, git, pull requests, CI, Android tooling and
-      timesheets around a single work context.
-    </td>
-  </tr>
   <tr>
     <td width="108"><a href="https://github.com/lscythe/gradlens"><img src="assets/sigils/gradlens.svg" width="96" alt="Sigil for gradlens"></a></td>
     <td>
