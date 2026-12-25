@@ -64,11 +64,11 @@ The full record is at [lscythe.dev/experience](https://lscythe.dev/experience).
 ### `LOG.03` · Latest entries
 
 <!-- BLOG-POST-LIST:START -->
+- `2026.12.24` · [Architecture Rules That Fail the Build](https://lscythe.dev/blog/architecture-rules-that-fail-the-build)
+- `2026.12.24` · [The Wasm Experiment](https://lscythe.dev/blog/kotlin-over-the-air/the-wasm-experiment)
 - `2026.03.09` · [The Cure](https://lscythe.dev/blog/migrating-legacy-code/the-cure)
 - `2026.03.07` · [Process Death – The Invisible Crash](https://lscythe.dev/blog/rebooting-android-basics/process-death)
 - `2026.03.06` · [Threading 101 – Mastering Dispatchers and Coroutines](https://lscythe.dev/blog/rebooting-android-basics/threading-101)
-- `2026.03.05` · [The Chaos](https://lscythe.dev/blog/migrating-legacy-code/the-chaos)
-- `2026.03.05` · [Memory Leak Hunting – The Modern Culprits](https://lscythe.dev/blog/rebooting-android-basics/memory-leak-hunting)
 
 <!-- BLOG-POST-LIST:END -->
 
